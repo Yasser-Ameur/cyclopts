@@ -263,7 +263,7 @@ def _canonical_command_chain(app: "App", command_chain: Sequence[str], recurse_p
 
 def _primary_command_name(
     app: Optional["App"], token: str, target, recurse_meta=True, recurse_parent_meta=True
-) -> Optional[str]:
+) -> str | None:
     """Return the name ``target`` was registered under in the app that owns ``token``.
 
     Mirrors the precedence of :func:`_combined_meta_command_mapping`. The merged mapping
